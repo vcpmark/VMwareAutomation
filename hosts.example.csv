@@ -1,0 +1,4 @@
+VMHost,vCenter
+esx01.lab.local,vc1.lab.local
+esx02.lab.local,vc1.lab.local
+esx10.lab.local,vc2.lab.local

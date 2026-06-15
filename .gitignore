@@ -1,0 +1,7 @@
+resources/
+_*
+
+# Real host lists may contain real infrastructure names/IPs.
+# Keep them local; commit hosts.example.csv as the documented template.
+hosts.csv
+hosts.json
